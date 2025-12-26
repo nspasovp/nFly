@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Drones FPV - Captura el Mundo</title>
+    <link rel="stylesheet" href="styles.css"> <!-- Link para el CSS externo -->
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            background: #333;
+            color: #fff;
+            position: fixed;
+            width: 100%;
+            z-index: 1000;
+        }
+        nav {
+            display: flex;
+            gap: 20px;
+        }
+        nav a {
+            color: #fff;
+            text-decoration: none;
+        }
+        .hero {
+            background: url('drone-hero.jpg') no-repeat center center/cover; /* Banner de fondo */
+            color: #fff;
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            padding: 20px;
+            margin-top: 60px; /* Espacio para el header fijo */
+        }
+        .services {
+            padding: 50px 20px;
+            background: #f4f4f4;
+            text-align: center;
+        }
+        .gallery {
+            padding: 50px 20px;
+        }
+        .testimonials {
+            padding: 50px 20px;
+            background: #e4e4e4;
+            text-align: center;
+        }
+        .contact {
+            padding: 50px 20px;
+        }
+        footer {
+            padding: 20px;
+            background: #333;
+            color: #fff;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <div class="logo">Tu Marca</div>
+    <nav>
+        <a href="#home">Inicio</a>
+        <a href="#services">Servicios</a>
+        <a href="#gallery">Galería</a>
+        <a href="#contact">Contacto</a>
+    </nav>
+    <a href="https://wa.me/tu_numero?text=Hola%20quiero%20más%20información" class="cta">¡Contáctame!</a>
+</header>
+
+<section class="hero" id="home">
+    <h1>Captura el mundo desde una nueva perspectiva</h1>
+    <a href="#projects" class="button">Ver nuestros proyectos</a>
+    <a href="https://wa.me/tu_numero?text=Hola%20quiero%20más%20información" class="button">Contáctame</a>
+</section>
+
+<section class="services" id="services">
+    <h2>Servicios Ofrecidos</h2>
+    <p>Grabación de reels, stories y anuncios con drones FPV de alta calidad.</p>
+    <div class="service-card">
+        <h3>Grabación de Reels</h3>
+        <p>Contenido dinámico para tus redes sociales.</p>
+    </div>
+    <div class="service-card">
+        <h3>Producción de Stories</h3>
+        <p>Crea historias visuales cautivadoras.</p>
+    </div>
+    <div class="service-card">
+        <h3>Anuncios</h3>
+        <p>Promociona tu negocio con videos impactantes.</p>
+    </div>
+</section>
+
+<section class="gallery" id="gallery">
+    <h2>Proyectos Recientes</h2>
+    <div class="gallery-grid">
+        <img src="proyecto1.jpg" alt="Proyecto 1" class="gallery-image">
+        <img src="proyecto2.jpg" alt="Proyecto 2" class="gallery-image">
+        <img src="proyecto3.jpg" alt="Proyecto 3" class="gallery-image">
+    </div>
+    <a href="#" class="button">Ver Más</a>
+</section>
+
+<section class="testimonials">
+    <h2>Lo Que Dicen Nuestros Clientes</h2>
+    <div class="testimonial-item">
+        <p>"Un servicio espectacular, los videos quedaron increíbles!" - Cliente Satisfecho</p>
+    </div>
+</section>
+
+<section class="contact" id="contact">
+    <h2>Contacta Conmigo</h2>
+    <a href="https://wa.me/tu_numero?text=Hola%20quiero%20más%20información" class="cta">Chat en WhatsApp</a>
+    <form>
+        <input type="text" placeholder="Tu Nombre" required>
+        <input type="email" placeholder="Tu Email" required>
+        <textarea placeholder="Tu Mensaje" required></textarea>
+        <button type="submit">Enviar</button>
+    </form>
+    <p>O envíame un correo a: <a href="mailto:tu_email@example.com">tu_email@example.com</a></p>
+</section>
+
+<footer>
+    <p>Síguenos en nuestras redes sociales:</p>
+    <p><a href="#">Instagram</a> | <a href="#">Facebook</a> | <a href="#">YouTube</a></p>
+    <p>© 2025 Tu Nombre. Todos los derechos reservados.</p>
+</footer>
+
+</body>
+</html>
